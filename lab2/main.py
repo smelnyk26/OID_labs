@@ -154,7 +154,7 @@ def seed_data(conn, n_sales=100_000):
 
         cities = [
             ("Київ", 1), ("Львів", 1), ("Одеса", 1),
-            ("Варшава", 2), ("Краків", 2),
+            ("Варшава", 2), ("Краків", 2), ("Люблін", 2),
             ("Берлін", 3), ("Мюнхен", 3)
         ]
         city_lookup = {}
@@ -224,7 +224,7 @@ def seed_data(conn, n_sales=100_000):
         """, sales)
 
     conn.commit()
-    print("✓ Бази даних наповнено тестовими наборами.")
+    print("Бази даних наповнено тестовими наборами.")
 
 
 def run_benchmark(conn):
@@ -255,7 +255,7 @@ def run_benchmark(conn):
             ORDER BY revenue DESC;
         """
 
-        print("\n--- Запит 1: Дохід за категоріями та кварталами ---")
+        print("\nЗапит 1: Дохід за категоріями та кварталами")
         t0 = time.time()
         cur.execute(query_star_1)
         _ = cur.fetchall()
@@ -294,7 +294,7 @@ def run_benchmark(conn):
             ORDER BY revenue DESC;
         """
 
-        print("\n--- Запит 2: Виручка та обсяг продажів за країнами та категоріями ---")
+        print("\n Запит 2: Виручка та обсяг продажів за країнами та категоріями")
         t0 = time.time()
         cur.execute(query_star_2)
         _ = cur.fetchall()
