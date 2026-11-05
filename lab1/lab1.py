@@ -11,7 +11,7 @@ PARQUET_SNAPPY = "transactions_snappy.parquet"
 PARQUET_GZIP = "transactions_gzip.parquet"
 PARQUET_NONE = "transactions_none.parquet"
 
-NUM_ROWS = 300_000
+NUM_ROWS = 30_000
 
 
 def generate_csv_data(filepath, n_rows):
